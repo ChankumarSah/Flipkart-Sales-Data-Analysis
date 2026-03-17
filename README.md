@@ -85,6 +85,10 @@ Key columns:
 - Customer distribution varies across different cities.
 
 ---
+## 📷 Dashboard Preview
+
+![Flipkart_Sales Dahboard](Flipkart_dashboard.jpeg)
+
 
 ## 📈 Visualizations
 
